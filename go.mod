@@ -1,22 +1,22 @@
 module kitty
 
-go 1.23
+go 1.24.0
 
 require (
 	github.com/ALTree/bigfloat v0.2.0
-	github.com/alecthomas/chroma/v2 v2.15.0
-	github.com/bmatcuk/doublestar/v4 v4.8.1
-	github.com/dlclark/regexp2 v1.11.4
+	github.com/alecthomas/chroma/v2 v2.21.1
+	github.com/bmatcuk/doublestar/v4 v4.9.1
+	github.com/dlclark/regexp2 v1.11.5
 	github.com/edwvee/exiffix v0.0.0-20240229113213-0dbb146775be
-	github.com/google/go-cmp v0.6.0
+	github.com/google/go-cmp v0.7.0
 	github.com/google/uuid v1.6.0
-	github.com/kovidgoyal/imaging v1.6.3
-	github.com/seancfoley/ipaddress-go v1.7.0
+	github.com/kovidgoyal/imaging v1.8.18
+	github.com/seancfoley/ipaddress-go v1.7.1
 	github.com/shirou/gopsutil/v3 v3.24.5
 	github.com/zeebo/xxh3 v1.0.2
 	golang.org/x/exp v0.0.0-20230801115018-d63ba01acd4b
-	golang.org/x/image v0.23.0
-	golang.org/x/sys v0.29.0
+	golang.org/x/image v0.34.0
+	golang.org/x/sys v0.39.0
 	howett.net/plist v1.0.1
 )
 
@@ -24,6 +24,8 @@ require (
 	github.com/disintegration/imaging v1.6.2 // indirect
 	github.com/go-ole/go-ole v1.2.6 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.5 // indirect
+	github.com/kovidgoyal/go-parallel v1.1.1 // indirect
+	github.com/kovidgoyal/go-shm v1.0.0 // indirect
 	github.com/lufia/plan9stats v0.0.0-20230326075908-cb1d2100619a // indirect
 	github.com/power-devops/perfstat v0.0.0-20221212215047-62379fc7944b // indirect
 	github.com/rwcarlsen/goexif v0.0.0-20190401172101-9e8deecbddbd // indirect
